@@ -1,0 +1,14 @@
+id: hitconctf2018
+name: HITCON 2018
+
+challenges:
+  - id: childrencache
+    name: PWN - 246 - Children Cache
+  - id: babytcache
+    name: PWN - 305 - Baby Tcache
+  - id: groot
+    name: PWN - 305 - Groot
+  - id: hitcon
+    name: PWN - 327 - HITCON
+  - id: tftp
+    name: PWN - 400 - tftp

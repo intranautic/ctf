@@ -1,0 +1,26 @@
+id: hitcon2017quals
+name: HITCON 2017 Quals
+
+challenges:
+  - id: start
+    name: PWN - 132 - Start
+  - id: easytosay
+    name: PWN - 144 - Easy To Say
+  - id: artifact
+    name: PWN - 192 - 完美無瑕~Impeccable Artifact~
+  - id: reeasy
+    name: PWN/MISC - 255 - RE easy to say
+  - id: babyfs
+    name: PWN - 315 - Baby FS
+  - id: sakura
+    name: REV - 218 - Sakura
+  - id: void
+    name: REV - 252 - 家徒四壁~Everlasting Imaginative Void~
+  - id: seccomp
+    name: REV - 271 - Seccomp
+  - id: luaky
+    name: CRYPTO - 257 - Luaky
+  - id: veryluaky
+    name: CRYPTO - 342 - Very Luaky
+  - id: sssp
+    name: CRYPTO - 400 - SSSP

@@ -1,0 +1,208 @@
+{
+  "all_guids": [
+    {
+      "address": 53248,
+      "guid": "2B0585EB-D8B8-49A9-8B8C-E21B01AEF2B7",
+      "name": "APPLE_LEGACY_LOAD_APP_FILE_GUID"
+    },
+    {
+      "address": 63520,
+      "guid": "964E5B21-6459-11D2-8E39-00A0C969723B",
+      "name": "EFI_BLOCK_IO_PROTOCOL_GUID"
+    },
+    {
+      "address": 63536,
+      "guid": "8868E871-E4F1-11D3-BC22-0080C73C8881",
+      "name": "EFI_ACPI_20_TABLE_GUID"
+    },
+    {
+      "address": 63552,
+      "guid": "EB9D2D30-2D88-11D3-9A16-0090273FC14D",
+      "name": "TCG_EFI_ACPI_TABLE_GUID"
+    },
+    {
+      "address": 63568,
+      "guid": "09576E91-6D3F-11D2-8E39-00A0C969723B",
+      "name": "EFI_DEVICE_PATH_PROTOCOL_GUID"
+    },
+    {
+      "address": 63584,
+      "guid": "5B1B31A1-9562-11D2-8E3F-00A0C969723B",
+      "name": "EFI_LOADED_IMAGE_PROTOCOL_GUID"
+    },
+    {
+      "address": 63600,
+      "guid": "F42F7782-012E-4C12-9956-49F94304F721",
+      "name": "EFI_CONSOLE_CONTROL_PROTOCOL_GUID"
+    },
+    {
+      "address": 63616,
+      "guid": "8BE4DF61-93CA-11D2-AA0D-00E098032B8C",
+      "name": "EFI_SIMPLE_BOOT_FLAG_VARIABLE_GUID"
+    },
+    {
+      "address": 64384,
+      "guid": "DD9E7534-7762-4698-8C14-F58517A625AA",
+      "name": "EFI_SIMPLE_TEXT_INPUT_EX_PROTOCOL_GUID"
+    }
+  ],
+  "all_services": [
+    {
+      "address": 19621,
+      "args": [
+        19593,
+        19590,
+        19613
+      ],
+      "offset": 320,
+      "service_name": "LocateProtocol",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 19791,
+      "args": [
+        18446744073709551615,
+        19766
+      ],
+      "offset": 96,
+      "service_name": "WaitForEvent",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 20183,
+      "args": [
+        20169
+      ],
+      "offset": 248,
+      "service_name": "Stall",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 20271,
+      "args": [
+        20265
+      ],
+      "offset": 104,
+      "service_name": "SignalEvent",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 20386,
+      "args": [
+        20372,
+        20369,
+        20363,
+        20366,
+        20362
+      ],
+      "offset": 56,
+      "service_name": "GetMemoryMap",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 20530,
+      "args": [
+        20480,
+        20507,
+        20484
+      ],
+      "offset": 88,
+      "service_name": "SetTimer",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 24629,
+      "args": [
+        24623,
+        24611,
+        24608,
+        24605
+      ],
+      "offset": 256,
+      "service_name": "SetWatchdogTimer",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 25863,
+      "args": [
+        25850,
+        25837,
+        25834,
+        25831,
+        25857
+      ],
+      "offset": 56,
+      "service_name": "GetMemoryMap",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 26349,
+      "args": [
+        18446744073709551615,
+        26321
+      ],
+      "offset": 96,
+      "service_name": "WaitForEvent",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 32477,
+      "args": [
+        32452
+      ],
+      "offset": 248,
+      "service_name": "Stall",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 51176,
+      "args": [
+        51173,
+        51158,
+        18446744073709551615
+      ],
+      "offset": 64,
+      "service_name": "AllocatePool",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 51422,
+      "args": [
+        18446744073709551615,
+        51393
+      ],
+      "offset": 40,
+      "service_name": "AllocatePages",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 51785,
+      "args": [
+        51782,
+        51767,
+        51778,
+        18446744073709551615,
+        51733
+      ],
+      "offset": 56,
+      "service_name": "GetMemoryMap",
+      "table_name": "EFI_BOOT_SERVICES"
+    },
+    {
+      "address": 51831,
+      "args": [],
+      "offset": 64,
+      "service_name": "AllocatePool",
+      "table_name": "EFI_BOOT_SERVICES"
+    }
+  ],
+  "bs_list": [
+    114088
+  ],
+  "image_handle_list": [
+    114096
+  ],
+  "st_list": [
+    114088
+  ]
+}
