@@ -1,0 +1,318 @@
+=== 0x08048ce0 - 0x08048f27 ===
+
+starbound:     file format elf32-i386
+
+
+Disassembly of section .text:
+
+08048ce0 <frame_dummy+0x20>:
+ 8048ce0:	d0 c9                	ror    cl,1
+ 8048ce2:	e9 79 ff ff ff       	jmp    8048c60 <register_tm_clones>
+ 8048ce7:	90                   	nop
+ 8048ce8:	e9 73 ff ff ff       	jmp    8048c60 <register_tm_clones>
+ 8048ced:	66 90                	xchg   ax,ax
+ 8048cef:	90                   	nop
+
+08048cf0 <cmd_go_back>:
+ 8048cf0:	c7 05 7c 81 05 08 65 	mov    DWORD PTR ds:0x805817c,0x8048d65
+ 8048cf7:	8d 04 08 
+ 8048cfa:	c3                   	ret
+
+08048cfb <cmd_move>:
+ 8048cfb:	c7 05 7c 81 05 08 be 	mov    DWORD PTR ds:0x805817c,0x80491be
+ 8048d02:	91 04 08 
+ 8048d05:	c3                   	ret
+
+08048d06 <cmd_build>:
+ 8048d06:	c7 05 7c 81 05 08 71 	mov    DWORD PTR ds:0x805817c,0x8049271
+ 8048d0d:	92 04 08 
+ 8048d10:	c3                   	ret
+
+08048d11 <cmd_settings>:
+ 8048d11:	c7 05 7c 81 05 08 0e 	mov    DWORD PTR ds:0x805817c,0x804930e
+ 8048d18:	93 04 08 
+ 8048d1b:	c3                   	ret
+
+08048d1c <cmd_set_autoview>:
+ 8048d1c:	83 3d cc 80 05 08 00 	cmp    DWORD PTR ds:0x80580cc,0x0
+ 8048d23:	0f 94 c0             	sete   al
+ 8048d26:	0f b6 c0             	movzx  eax,al
+ 8048d29:	a3 cc 80 05 08       	mov    ds:0x80580cc,eax
+ 8048d2e:	c3                   	ret
+
+08048d2f <cmd_multiplayer>:
+ 8048d2f:	c7 05 7c 81 05 08 4c 	mov    DWORD PTR ds:0x805817c,0x8048e4c
+ 8048d36:	8e 04 08 
+ 8048d39:	c3                   	ret
+
+08048d3a <do_afk>:
+ 8048d3a:	83 ec 1c             	sub    esp,0x1c
+ 8048d3d:	c7 44 24 08 d0 80 05 	mov    DWORD PTR [esp+0x8],0x80580d0
+ 8048d44:	08 
+ 8048d45:	c7 44 24 04 10 a7 04 	mov    DWORD PTR [esp+0x4],0x804a710
+ 8048d4c:	08 
+ 8048d4d:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 8048d54:	e8 97 fc ff ff       	call   80489f0 <__printf_chk@plt>
+ 8048d59:	c7 04 24 00 00 00 00 	mov    DWORD PTR [esp],0x0
+ 8048d60:	e8 7b fe ff ff       	call   8048be0 <exit@plt>
+
+08048d65 <show_main_menu>:
+ 8048d65:	83 ec 1c             	sub    esp,0x1c
+ 8048d68:	c7 04 24 22 a7 04 08 	mov    DWORD PTR [esp],0x804a722
+ 8048d6f:	e8 1c fe ff ff       	call   8048b90 <puts@plt>
+ 8048d74:	c7 04 24 36 a7 04 08 	mov    DWORD PTR [esp],0x804a736
+ 8048d7b:	e8 10 fe ff ff       	call   8048b90 <puts@plt>
+ 8048d80:	c7 04 24 40 a7 04 08 	mov    DWORD PTR [esp],0x804a740
+ 8048d87:	e8 04 fe ff ff       	call   8048b90 <puts@plt>
+ 8048d8c:	c7 04 24 4a a7 04 08 	mov    DWORD PTR [esp],0x804a74a
+ 8048d93:	e8 f8 fd ff ff       	call   8048b90 <puts@plt>
+ 8048d98:	c7 04 24 54 a7 04 08 	mov    DWORD PTR [esp],0x804a754
+ 8048d9f:	e8 ec fd ff ff       	call   8048b90 <puts@plt>
+ 8048da4:	c7 04 24 5e a7 04 08 	mov    DWORD PTR [esp],0x804a75e
+ 8048dab:	e8 e0 fd ff ff       	call   8048b90 <puts@plt>
+ 8048db0:	c7 04 24 69 a7 04 08 	mov    DWORD PTR [esp],0x804a769
+ 8048db7:	e8 d4 fd ff ff       	call   8048b90 <puts@plt>
+ 8048dbc:	c7 04 24 73 a7 04 08 	mov    DWORD PTR [esp],0x804a773
+ 8048dc3:	e8 c8 fd ff ff       	call   8048b90 <puts@plt>
+ 8048dc8:	c7 04 24 81 a7 04 08 	mov    DWORD PTR [esp],0x804a781
+ 8048dcf:	e8 bc fd ff ff       	call   8048b90 <puts@plt>
+ 8048dd4:	c7 44 24 04 92 a7 04 	mov    DWORD PTR [esp+0x4],0x804a792
+ 8048ddb:	08 
+ 8048ddc:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 8048de3:	e8 08 fc ff ff       	call   80489f0 <__printf_chk@plt>
+ 8048de8:	b8 00 00 00 00       	mov    eax,0x0
+ 8048ded:	eb 0e                	jmp    8048dfd <show_main_menu+0x98>
+ 8048def:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+ 8048df6:	07 8f 04 08 
+ 8048dfa:	83 c0 01             	add    eax,0x1
+ 8048dfd:	83 f8 09             	cmp    eax,0x9
+ 8048e00:	7e ed                	jle    8048def <show_main_menu+0x8a>
+ 8048e02:	c7 05 58 81 05 08 b7 	mov    DWORD PTR ds:0x8058158,0x8049ab7
+ 8048e09:	9a 04 08 
+ 8048e0c:	c7 05 5c 81 05 08 fb 	mov    DWORD PTR ds:0x805815c,0x8048cfb
+ 8048e13:	8c 04 08 
+ 8048e16:	c7 05 60 81 05 08 27 	mov    DWORD PTR ds:0x8058160,0x8048f27
+ 8048e1d:	8f 04 08 
+ 8048e20:	c7 05 64 81 05 08 06 	mov    DWORD PTR ds:0x8058164,0x8048d06
+ 8048e27:	8d 04 08 
+ 8048e2a:	c7 05 68 81 05 08 98 	mov    DWORD PTR ds:0x8058168,0x8049d98
+ 8048e31:	9d 04 08 
+ 8048e34:	c7 05 6c 81 05 08 11 	mov    DWORD PTR ds:0x805816c,0x8048d11
+ 8048e3b:	8d 04 08 
+ 8048e3e:	c7 05 70 81 05 08 2f 	mov    DWORD PTR ds:0x8058170,0x8048d2f
+ 8048e45:	8d 04 08 
+ 8048e48:	83 c4 1c             	add    esp,0x1c
+ 8048e4b:	c3                   	ret
+
+08048e4c <show_multiplayer_menu>:
+ 8048e4c:	83 ec 1c             	sub    esp,0x1c
+ 8048e4f:	c7 04 24 cc 1d 05 08 	mov    DWORD PTR [esp],0x8051dcc
+ 8048e56:	e8 35 fd ff ff       	call   8048b90 <puts@plt>
+ 8048e5b:	c7 04 24 36 a7 04 08 	mov    DWORD PTR [esp],0x804a736
+ 8048e62:	e8 29 fd ff ff       	call   8048b90 <puts@plt>
+ 8048e67:	c7 04 24 95 a7 04 08 	mov    DWORD PTR [esp],0x804a795
+ 8048e6e:	e8 1d fd ff ff       	call   8048b90 <puts@plt>
+ 8048e73:	c7 04 24 9f a7 04 08 	mov    DWORD PTR [esp],0x804a79f
+ 8048e7a:	e8 11 fd ff ff       	call   8048b90 <puts@plt>
+ 8048e7f:	c7 04 24 ab a7 04 08 	mov    DWORD PTR [esp],0x804a7ab
+ 8048e86:	e8 05 fd ff ff       	call   8048b90 <puts@plt>
+ 8048e8b:	c7 04 24 b8 a7 04 08 	mov    DWORD PTR [esp],0x804a7b8
+ 8048e92:	e8 f9 fc ff ff       	call   8048b90 <puts@plt>
+ 8048e97:	c7 04 24 c6 a7 04 08 	mov    DWORD PTR [esp],0x804a7c6
+ 8048e9e:	e8 ed fc ff ff       	call   8048b90 <puts@plt>
+ 8048ea3:	c7 44 24 04 92 a7 04 	mov    DWORD PTR [esp+0x4],0x804a792
+ 8048eaa:	08 
+ 8048eab:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 8048eb2:	e8 39 fb ff ff       	call   80489f0 <__printf_chk@plt>
+ 8048eb7:	b8 00 00 00 00       	mov    eax,0x0
+ 8048ebc:	eb 0e                	jmp    8048ecc <show_multiplayer_menu+0x80>
+ 8048ebe:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+ 8048ec5:	07 8f 04 08 
+ 8048ec9:	83 c0 01             	add    eax,0x1
+ 8048ecc:	83 f8 09             	cmp    eax,0x9
+ 8048ecf:	7e ed                	jle    8048ebe <show_multiplayer_menu+0x72>
+ 8048ed1:	c7 05 58 81 05 08 f0 	mov    DWORD PTR ds:0x8058158,0x8048cf0
+ 8048ed8:	8c 04 08 
+ 8048edb:	c7 05 5c 81 05 08 c1 	mov    DWORD PTR ds:0x805815c,0x80493c1
+ 8048ee2:	93 04 08 
+ 8048ee5:	c7 05 60 81 05 08 f0 	mov    DWORD PTR ds:0x8058160,0x80498f0
+ 8048eec:	98 04 08 
+ 8048eef:	c7 05 64 81 05 08 4c 	mov    DWORD PTR ds:0x8058164,0x804a44c
+ 8048ef6:	a4 04 08 
+ 8048ef9:	c7 05 68 81 05 08 b2 	mov    DWORD PTR ds:0x8058168,0x804a1b2
+ 8048f00:	a1 04 08 
+ 8048f03:	83 c4 1c             	add    esp,0x1c
+ 8048f06:	c3                   	ret
+
+08048f07 <cmd_nop>:
+ 8048f07:	83 ec 1c             	sub    esp,0x1c
+ 8048f0a:	c7 04 24 f0 1d 05 08 	mov    DWORD PTR [esp],0x8051df0
+ 8048f11:	e8 7a fc ff ff       	call   8048b90 <puts@plt>
+ 8048f16:	a1 e0 50 05 08       	mov    eax,ds:0x80550e0
+ 8048f1b:	89 04 24             	mov    DWORD PTR [esp],eax
+ 8048f1e:	e8 6d fc ff ff       	call   8048b90 <puts@plt>
+ 8048f23:	83 c4 1c             	add    esp,0x1c
+ 8048f26:	c3                   	ret
+
+=== 0x0804930e - 0x080494de ===
+
+starbound:     file format elf32-i386
+
+
+Disassembly of section .text:
+
+0804930e <show_settings_menu>:
+ 804930e:	83 ec 1c             	sub    esp,0x1c
+ 8049311:	83 3d cc 80 05 08 00 	cmp    DWORD PTR ds:0x80580cc,0x0
+ 8049318:	74 05                	je     804931f <show_settings_menu+0x11>
+ 804931a:	e8 08 fc ff ff       	call   8048f27 <cmd_view>
+ 804931f:	c7 04 24 53 a8 04 08 	mov    DWORD PTR [esp],0x804a853
+ 8049326:	e8 65 f8 ff ff       	call   8048b90 <puts@plt>
+ 804932b:	c7 04 24 36 a7 04 08 	mov    DWORD PTR [esp],0x804a736
+ 8049332:	e8 59 f8 ff ff       	call   8048b90 <puts@plt>
+ 8049337:	c7 04 24 95 a7 04 08 	mov    DWORD PTR [esp],0x804a795
+ 804933e:	e8 4d f8 ff ff       	call   8048b90 <puts@plt>
+ 8049343:	c7 04 24 71 a8 04 08 	mov    DWORD PTR [esp],0x804a871
+ 804934a:	e8 41 f8 ff ff       	call   8048b90 <puts@plt>
+ 804934f:	c7 04 24 7b a8 04 08 	mov    DWORD PTR [esp],0x804a87b
+ 8049356:	e8 35 f8 ff ff       	call   8048b90 <puts@plt>
+ 804935b:	c7 04 24 83 a8 04 08 	mov    DWORD PTR [esp],0x804a883
+ 8049362:	e8 29 f8 ff ff       	call   8048b90 <puts@plt>
+ 8049367:	c7 44 24 04 92 a7 04 	mov    DWORD PTR [esp+0x4],0x804a792
+ 804936e:	08 
+ 804936f:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 8049376:	e8 75 f6 ff ff       	call   80489f0 <__printf_chk@plt>
+ 804937b:	b8 00 00 00 00       	mov    eax,0x0
+ 8049380:	eb 0e                	jmp    8049390 <show_settings_menu+0x82>
+ 8049382:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+ 8049389:	07 8f 04 08 
+ 804938d:	83 c0 01             	add    eax,0x1
+ 8049390:	83 f8 09             	cmp    eax,0x9
+ 8049393:	7e ed                	jle    8049382 <show_settings_menu+0x74>
+ 8049395:	c7 05 58 81 05 08 f0 	mov    DWORD PTR ds:0x8058158,0x8048cf0
+ 804939c:	8c 04 08 
+ 804939f:	c7 05 5c 81 05 08 4c 	mov    DWORD PTR ds:0x805815c,0x804994c
+ 80493a6:	99 04 08 
+ 80493a9:	c7 05 60 81 05 08 82 	mov    DWORD PTR ds:0x8058160,0x8049982
+ 80493b0:	99 04 08 
+ 80493b3:	c7 05 64 81 05 08 1c 	mov    DWORD PTR ds:0x8058164,0x8048d1c
+ 80493ba:	8d 04 08 
+ 80493bd:	83 c4 1c             	add    esp,0x1c
+ 80493c0:	c3                   	ret
+
+080493c1 <cmd_multiplayer_enable>:
+ 80493c1:	57                   	push   edi
+ 80493c2:	56                   	push   esi
+ 80493c3:	53                   	push   ebx
+ 80493c4:	81 ec a0 00 00 00    	sub    esp,0xa0
+ 80493ca:	a1 c4 80 05 08       	mov    eax,ds:0x80580c4
+ 80493cf:	83 f8 ff             	cmp    eax,0xffffffff
+ 80493d2:	74 08                	je     80493dc <cmd_multiplayer_enable+0x1b>
+ 80493d4:	89 04 24             	mov    DWORD PTR [esp],eax
+ 80493d7:	e8 64 f7 ff ff       	call   8048b40 <close@plt>
+ 80493dc:	66 c7 44 24 32 01 00 	mov    WORD PTR [esp+0x32],0x1
+ 80493e3:	c7 44 24 08 00 00 00 	mov    DWORD PTR [esp+0x8],0x0
+ 80493ea:	00 
+ 80493eb:	c7 44 24 04 02 00 00 	mov    DWORD PTR [esp+0x4],0x2
+ 80493f2:	00 
+ 80493f3:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 80493fa:	e8 c1 f6 ff ff       	call   8048ac0 <socket@plt>
+ 80493ff:	a3 c4 80 05 08       	mov    ds:0x80580c4,eax
+ 8049404:	85 c0                	test   eax,eax
+ 8049406:	0f 88 af 00 00 00    	js     80494bb <cmd_multiplayer_enable+0xfa>
+ 804940c:	c7 44 24 04 c0 01 00 	mov    DWORD PTR [esp+0x4],0x1c0
+ 8049413:	00 
+ 8049414:	c7 04 24 94 a8 04 08 	mov    DWORD PTR [esp],0x804a894
+ 804941b:	e8 80 f5 ff ff       	call   80489a0 <mkdir@plt>
+ 8049420:	e8 6b f5 ff ff       	call   8048990 <getpid@plt>
+ 8049425:	89 c6                	mov    esi,eax
+ 8049427:	89 44 24 10          	mov    DWORD PTR [esp+0x10],eax
+ 804942b:	c7 44 24 0c b4 1e 05 	mov    DWORD PTR [esp+0xc],0x8051eb4
+ 8049432:	08 
+ 8049433:	c7 44 24 08 6c 00 00 	mov    DWORD PTR [esp+0x8],0x6c
+ 804943a:	00 
+ 804943b:	c7 44 24 04 01 00 00 	mov    DWORD PTR [esp+0x4],0x1
+ 8049442:	00 
+ 8049443:	8d 7c 24 32          	lea    edi,[esp+0x32]
+ 8049447:	8d 5c 24 34          	lea    ebx,[esp+0x34]
+ 804944b:	89 1c 24             	mov    DWORD PTR [esp],ebx
+ 804944e:	e8 6d f7 ff ff       	call   8048bc0 <__sprintf_chk@plt>
+ 8049453:	89 1c 24             	mov    DWORD PTR [esp],ebx
+ 8049456:	e8 a5 f6 ff ff       	call   8048b00 <unlink@plt>
+ 804945b:	c7 44 24 08 6e 00 00 	mov    DWORD PTR [esp+0x8],0x6e
+ 8049462:	00 
+ 8049463:	89 7c 24 04          	mov    DWORD PTR [esp+0x4],edi
+ 8049467:	a1 c4 80 05 08       	mov    eax,ds:0x80580c4
+ 804946c:	89 04 24             	mov    DWORD PTR [esp],eax
+ 804946f:	e8 ac f6 ff ff       	call   8048b20 <bind@plt>
+ 8049474:	85 c0                	test   eax,eax
+ 8049476:	78 43                	js     80494bb <cmd_multiplayer_enable+0xfa>
+ 8049478:	c7 44 24 2c 6e 00 00 	mov    DWORD PTR [esp+0x2c],0x6e
+ 804947f:	00 
+ 8049480:	8d 44 24 2c          	lea    eax,[esp+0x2c]
+ 8049484:	89 44 24 08          	mov    DWORD PTR [esp+0x8],eax
+ 8049488:	8d 44 24 32          	lea    eax,[esp+0x32]
+ 804948c:	89 44 24 04          	mov    DWORD PTR [esp+0x4],eax
+ 8049490:	a1 c4 80 05 08       	mov    eax,ds:0x80580c4
+ 8049495:	89 04 24             	mov    DWORD PTR [esp],eax
+ 8049498:	e8 13 f5 ff ff       	call   80489b0 <getsockname@plt>
+ 804949d:	85 c0                	test   eax,eax
+ 804949f:	78 1a                	js     80494bb <cmd_multiplayer_enable+0xfa>
+ 80494a1:	89 74 24 08          	mov    DWORD PTR [esp+0x8],esi
+ 80494a5:	c7 44 24 04 b1 a8 04 	mov    DWORD PTR [esp+0x4],0x804a8b1
+ 80494ac:	08 
+ 80494ad:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 80494b4:	e8 37 f5 ff ff       	call   80489f0 <__printf_chk@plt>
+ 80494b9:	eb 19                	jmp    80494d4 <cmd_multiplayer_enable+0x113>
+ 80494bb:	c7 04 24 cb a8 04 08 	mov    DWORD PTR [esp],0x804a8cb
+ 80494c2:	e8 c9 f6 ff ff       	call   8048b90 <puts@plt>
+ 80494c7:	a1 c4 80 05 08       	mov    eax,ds:0x80580c4
+ 80494cc:	89 04 24             	mov    DWORD PTR [esp],eax
+ 80494cf:	e8 6c f6 ff ff       	call   8048b40 <close@plt>
+ 80494d4:	81 c4 a0 00 00 00    	add    esp,0xa0
+ 80494da:	5b                   	pop    ebx
+ 80494db:	5e                   	pop    esi
+ 80494dc:	5f                   	pop    edi
+ 80494dd:	c3                   	ret
+
+=== rodata strings with VA ===
+There are 30 section headers, starting at offset 0xee54:
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .interp           PROGBITS        08048154 000154 000013 00   A  0   0  1
+  [ 2] .note.ABI-tag     NOTE            08048168 000168 000020 00   A  0   0  4
+  [ 3] .note.gnu.bu[...] NOTE            08048188 000188 000024 00   A  0   0  4
+  [ 4] .gnu.hash         GNU_HASH        080481ac 0001ac 000030 04   A  5   0  4
+  [ 5] .dynsym           DYNSYM          080481dc 0001dc 000320 10   A  6   1  4
+  [ 6] .dynstr           STRTAB          080484fc 0004fc 0001f6 00   A  0   0  1
+  [ 7] .gnu.version      VERSYM          080486f2 0006f2 000064 02   A  5   0  2
+  [ 8] .gnu.version_r    VERNEED         08048758 000758 000050 00   A  6   2  4
+  [ 9] .rel.dyn          REL             080487a8 0007a8 000020 08   A  5   0  4
+  [10] .rel.plt          REL             080487c8 0007c8 000150 08   A  5  12  4
+  [11] .init             PROGBITS        08048918 000918 000023 00  AX  0   0  4
+  [12] .plt              PROGBITS        08048940 000940 0002b0 04  AX  0   0 16
+  [13] .text             PROGBITS        08048bf0 000bf0 001b02 00  AX  0   0 16
+  [14] .fini             PROGBITS        0804a6f4 0026f4 000014 00  AX  0   0  4
+  [15] .rodata           PROGBITS        0804a708 002708 008f2c 00   A  0   0  4
+  [16] .eh_frame_hdr     PROGBITS        08053634 00b634 00015c 00   A  0   0  4
+  [17] .eh_frame         PROGBITS        08053790 00b790 000598 00   A  0   0  4
+  [18] .init_array       INIT_ARRAY      08054efc 00befc 000004 00  WA  0   0  4
+  [19] .fini_array       FINI_ARRAY      08054f00 00bf00 000008 00  WA  0   0  4
+  [20] .jcr              PROGBITS        08054f08 00bf08 000004 00  WA  0   0  4
+  [21] .dynamic          DYNAMIC         08054f0c 00bf0c 0000f0 08  WA  6   0  4
+  [22] .got              PROGBITS        08054ffc 00bffc 000004 04  WA  0   0  4
+  [23] .got.plt          PROGBITS        08055000 00c000 0000b4 04  WA  0   0  4
+  [24] .data             PROGBITS        080550c0 00c0c0 002c68 00  WA  0   0 32
+  [25] .bss              NOBITS          08057d40 00ed28 000440 00  WA  0   0 32
+  [26] .comment          PROGBITS        00000000 00ed28 000024 01  MS  0   0  1
+  [27] .shstrtab         STRTAB          00000000 00ed4c 000106 00      0   0  1
+  [28] .symtab           SYMTAB          00000000 00f304 000970 10     29  45  4
+  [29] .strtab           STRTAB          00000000 00fc74 0007a9 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+

@@ -1,0 +1,480 @@
+=== xrefs to cmds table 0x8058154 / 0x805817c ===
+347: 8048cf0:	c7 05 7c 81 05 08 65 	mov    DWORD PTR ds:0x805817c,0x8048d65
+352: 8048cfb:	c7 05 7c 81 05 08 be 	mov    DWORD PTR ds:0x805817c,0x80491be
+357: 8048d06:	c7 05 7c 81 05 08 71 	mov    DWORD PTR ds:0x805817c,0x8049271
+362: 8048d11:	c7 05 7c 81 05 08 0e 	mov    DWORD PTR ds:0x805817c,0x804930e
+374: 8048d2f:	c7 05 7c 81 05 08 4c 	mov    DWORD PTR ds:0x805817c,0x8048e4c
+415: 8048def:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+424: 8048e16:	c7 05 60 81 05 08 27 	mov    DWORD PTR ds:0x8058160,0x8048f27
+426: 8048e20:	c7 05 64 81 05 08 06 	mov    DWORD PTR ds:0x8058164,0x8048d06
+428: 8048e2a:	c7 05 68 81 05 08 98 	mov    DWORD PTR ds:0x8058168,0x8049d98
+430: 8048e34:	c7 05 6c 81 05 08 11 	mov    DWORD PTR ds:0x805816c,0x8048d11
+432: 8048e3e:	c7 05 70 81 05 08 2f 	mov    DWORD PTR ds:0x8058170,0x8048d2f
+459: 8048ebe:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+468: 8048ee5:	c7 05 60 81 05 08 f0 	mov    DWORD PTR ds:0x8058160,0x80498f0
+470: 8048eef:	c7 05 64 81 05 08 4c 	mov    DWORD PTR ds:0x8058164,0x804a44c
+472: 8048ef9:	c7 05 68 81 05 08 b2 	mov    DWORD PTR ds:0x8058168,0x804a1b2
+708: 8049232:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+717: 8049259:	c7 05 60 81 05 08 7b 	mov    DWORD PTR ds:0x8058160,0x8049e7b
+719: 8049263:	c7 05 64 81 05 08 b1 	mov    DWORD PTR ds:0x8058164,0x8049eb1
+745: 80492d9:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+754: 8049300:	c7 05 60 81 05 08 be 	mov    DWORD PTR ds:0x8058160,0x804a0be
+782: 8049382:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+791: 80493a9:	c7 05 60 81 05 08 82 	mov    DWORD PTR ds:0x8058160,0x8049982
+793: 80493b3:	c7 05 64 81 05 08 1c 	mov    DWORD PTR ds:0x8058164,0x8048d1c
+2080: 804a627:	ff 15 7c 81 05 08    	call   DWORD PTR ds:0x805817c
+2095: 804a65d:	ff 14 85 54 81 05 08 	call   DWORD PTR [eax*4+0x8058154]
+
+=== strings (.rodata, menu-related) ===
+    154 /lib/ld-linux.so.2
+    4fd libcrypto.so.1.0.0
+    510 _ITM_deregisterTMCloneTable
+    52c __gmon_start__
+    53b _Jv_RegisterClasses
+    54f _ITM_registerTMCloneTable
+    569 MD5_Final
+    573 MD5_Init
+    57c MD5_Update
+    587 libc.so.6
+    591 _IO_stdin_used
+    5a0 socket
+    5a7 strcpy
+    5ae __printf_chk
+    5bb exit
+    5c0 memfrob
+    5c8 srand
+    5ce connect
+    5d6 signal
+    5dd puts
+    5e2 unlink
+    5e9 putchar
+    5f1 mkdir
+    5f7 stdin
+    5fd getpid
+    604 strtol
+    60b fgets
+    611 bind
+    616 read
+    61b stdout
+    622 inet_addr
+    62c lseek
+    632 memcpy
+    639 malloc
+    640 getenv
+    647 stderr
+    64e alarm
+    654 __memset_chk
+    661 usleep
+    668 close
+    66e open
+    673 getsockname
+    67f sendto
+    686 getline
+    68e __strcpy_chk
+    69b setvbuf
+    6a3 __sprintf_chk
+    6b1 __libc_start_main
+    6c3 write
+    6c9 free
+    6ce GLIBC_2.3.4
+    6da GLIBC_2.0
+    6e4 OPENSSL_1.0.0
+    bf8 PTRh
+    f27 UWVS
+   1113 gfff
+   113c gfff
+   1186 D$*|
+   118b D$\|
+   11b9 [^_]
+   1479 D$,n
+   14de UWVS
+   1566 gfff
+   16e3 [^_]
+   1d1d |$ yud
+   21b2 UWVS
+   23fa [^_]
+   2600  [^_
+   26dc [^_]
+   2710 [Info] %s is AFK
+   2723 -+STARBOUND v1.0+-
+   2736   0. Exit
+   2740   1. Info
+   274a   2. Move
+   2754   3. View
+   275e   4. Tools
+   2769   5. Kill
+   2773   6. Settings
+   2781   7. Multiplayer
+   2795   1. Back
+   279f   2. Enable
+   27ab   3. Disable
+   27b8   4. Teleport
+   27c6   5. Share Your Coordinate
+   27e2 -+STARBOUND v1.0: MOVE+-
+   27fb   2. Left
+   2805   3. Right
+   2810   4. Jump
+   281b -+STARBOUND v1.0: TOOLS+-
+   2835   2. Pickaxe
+   2842   3. Cobblestone
+   2854 -+STARBOUND v1.0: SETTINGS+-
+   2871   2. Name
+   287b   3. IP
+   2883   4. Toggle View
+   2894 /home/starbound/.multiplayer
+   28b1 [Info] Portal %d enabled
+   28cb [Error] Fail to enable
+   28e2 127.0.0.1
+   28ec [Info] Landing ...
+   28ff /dev/urandom
+   290c REMOTE_HOST
+   2918 [Info] Portal disabled
+   292f Enter your name: 
+   2941 Enter your IP address: 
+   2959 /home/starbound/hint
+   296f  |  Server ID: 
+   297f %02X
+   2984  |  Seed: %08X
+   2994  |  Size: %d
+   29a2  +  Player: %s (from %s)
+   29bc  |  Position: %d
+   29ce  |  HP: %d
+   29da  |  Cobblestone: %d
+   29ef  |  Score: %d
+   29fe Goodbye, %s
+   2a0b [Info] Record sended.
+   2a21 Save your record? (y/n)
+   2a39 Map seed: %08X
+   2a48 Score: %d
+   2a53 Why???? 
+   2a5c *Tried to swim in lava*
+   2a74 So hot!!
+   2a7d *Burned to death*
+   2a8f [Info] Moved left...
+   2aa4 [Info] Moved right...
+   2aba left or right? 
+   2aca left
+   2acf Iku~~ 
+   2ad6 Landing .
+   2ae0  Ouch!
+   2ae7 [Info] Dig..dig..dig..
+   2afe >Crash< ... so hard!
+   2b13 No more cobblestone :(
+   2b2a I can't breathe anymore!!
+   2b44 *Suffocated*
+   2b51 Your friend's portal ID: 
+   2b6b Make some comments: 
+   2b80 [Info] Completed
+   2b91 [Error] Transmission error :(
+   2baf [Info] Receiving (
+   2bc2 %dly
+   2bc8 Start teleporting!
+   2bdb 3-D Man
+   2be3 A'lars
+   2bea Aardwolf
+   2bf3 Abdul Alhazred
+   2c02 Abe Brown
+   2c0c Abigail Brand
+   2c1a Abner Jenkins
+   2c28 Abner Little
+   2c35 Abominable Snowman
+   2c48 Abomination
+   2c54 Abominatrix
+   2c60 Abraham Cornelius
+   2c72 Abraxas
+   2c7a Absalom
+   2c82 Absorbing Man
+   2c90 Access
+   2c97 Achebe
+   2c9e Achelous
+   2ca7 Achilles
+   2cb0 Acrobat
+   2cb8 Adam II
+   2cc0 Adam Warlock
+   2ccd Adam X
+   2cd4 Administrator
+   2ce2 Adonis
+   2ce9 Adrenazon
+   2cf3 Adri Nital
+   2cfe Adrian Corbo
+   2d0b Adrian Toomes
+   2d19 Adrienne Frost
+   2d28 Adversary
+   2d32 Advisor
+   2d3a Aegis
+   2d40 Aelfyre Whitemane
+   2d52 Aero
+   2d57 Aftershock
+   2d62 Agamemnon
+   2d6c Agamotto
+   2d75 Agatha Harkness
+   2d85 Aged Genghis
+   2d92 Agent Axis
+   2d9d Agent Cheesecake
+   2dae Agent X
+   2db6 Agent Zero
+   2dc1 Aggamon
+   2dc9 Aginar
+   2dd0 Agon
+   2dd5 Agony
+   2ddb Agron
+   2de1 Aguja
+   2de7 Ahab
+   2dec Ahmet Abdol
+   2df8 Ahura
+   2dfe Airborne
+   2e07 Aireo
+   2e0d Airstrike
+   2e17 Ajak
+
+=== cmd_view ===
+
+starbound:     file format elf32-i386
+
+
+Disassembly of section .text:
+
+08048f27 <cmd_view>:
+ 8048f27:	55                   	push   ebp
+ 8048f28:	57                   	push   edi
+ 8048f29:	56                   	push   esi
+ 8048f2a:	53                   	push   ebx
+ 8048f2b:	81 ec dc 00 00 00    	sub    esp,0xdc
+ 8048f31:	a1 88 7f 05 08       	mov    eax,ds:0x8057f88
+ 8048f36:	89 44 24 1c          	mov    DWORD PTR [esp+0x1c],eax
+ 8048f3a:	8b 35 84 7f 05 08    	mov    esi,DWORD PTR ds:0x8057f84
+ 8048f40:	bb 00 00 00 00       	mov    ebx,0x0
+ 8048f45:	bf 0c 00 00 00       	mov    edi,0xc
+ 8048f4a:	89 c5                	mov    ebp,eax
+ 8048f4c:	eb 3e                	jmp    8048f8c <cmd_view+0x65>
+ 8048f4e:	8d 44 2b e7          	lea    eax,[ebx+ebp*1-0x19]
+ 8048f52:	01 f0                	add    eax,esi
+ 8048f54:	99                   	cdq
+ 8048f55:	f7 fe                	idiv   esi
+ 8048f57:	89 d0                	mov    eax,edx
+ 8048f59:	d1 f8                	sar    eax,1
+ 8048f5b:	89 d1                	mov    ecx,edx
+ 8048f5d:	83 e1 01             	and    ecx,0x1
+ 8048f60:	c1 e1 02             	shl    ecx,0x2
+ 8048f63:	0f be 80 98 7f 05 08 	movsx  eax,BYTE PTR [eax+0x8057f98]
+ 8048f6a:	d3 f8                	sar    eax,cl
+ 8048f6c:	83 e0 0f             	and    eax,0xf
+ 8048f6f:	88 84 1c 9d 00 00 00 	mov    BYTE PTR [esp+ebx*1+0x9d],al
+ 8048f76:	2b 15 50 81 05 08    	sub    edx,DWORD PTR ds:0x8058150
+ 8048f7c:	8d 52 02             	lea    edx,[edx+0x2]
+ 8048f7f:	83 fa 04             	cmp    edx,0x4
+ 8048f82:	0f 46 c7             	cmovbe eax,edi
+ 8048f85:	88 44 1c 6a          	mov    BYTE PTR [esp+ebx*1+0x6a],al
+ 8048f89:	83 c3 01             	add    ebx,0x1
+ 8048f8c:	83 fb 32             	cmp    ebx,0x32
+ 8048f8f:	7e bd                	jle    8048f4e <cmd_view+0x27>
+ 8048f91:	c7 04 24 14 1e 05 08 	mov    DWORD PTR [esp],0x8051e14
+ 8048f98:	e8 f3 fb ff ff       	call   8048b90 <puts@plt>
+ 8048f9d:	a1 90 7f 05 08       	mov    eax,ds:0x8057f90
+ 8048fa2:	89 44 24 14          	mov    DWORD PTR [esp+0x14],eax
+ 8048fa6:	a1 88 7f 05 08       	mov    eax,ds:0x8057f88
+ 8048fab:	89 44 24 10          	mov    DWORD PTR [esp+0x10],eax
+ 8048faf:	c7 44 24 0c 48 1e 05 	mov    DWORD PTR [esp+0xc],0x8051e48
+ 8048fb6:	08 
+ 8048fb7:	c7 44 24 08 40 00 00 	mov    DWORD PTR [esp+0x8],0x40
+ 8048fbe:	00 
+ 8048fbf:	c7 44 24 04 01 00 00 	mov    DWORD PTR [esp+0x4],0x1
+ 8048fc6:	00 
+ 8048fc7:	8d 44 24 2a          	lea    eax,[esp+0x2a]
+ 8048fcb:	89 04 24             	mov    DWORD PTR [esp],eax
+ 8048fce:	e8 ed fb ff ff       	call   8048bc0 <__sprintf_chk@plt>
+ 8048fd3:	bf 11 00 00 00       	mov    edi,0x11
+ 8048fd8:	e9 c6 01 00 00       	jmp    80491a3 <cmd_view+0x27c>
+ 8048fdd:	0f b6 7c 1c 6a       	movzx  edi,BYTE PTR [esp+ebx*1+0x6a]
+ 8048fe2:	89 f8                	mov    eax,edi
+ 8048fe4:	0f be c0             	movsx  eax,al
+ 8048fe7:	39 c6                	cmp    esi,eax
+ 8048fe9:	75 0f                	jne    8048ffa <cmd_view+0xd3>
+ 8048feb:	83 fb 19             	cmp    ebx,0x19
+ 8048fee:	75 0a                	jne    8048ffa <cmd_view+0xd3>
+ 8048ff0:	c6 44 1c 2a 6f       	mov    BYTE PTR [esp+ebx*1+0x2a],0x6f
+ 8048ff5:	e9 65 01 00 00       	jmp    804915f <cmd_view+0x238>
+ 8048ffa:	3b 44 24 18          	cmp    eax,DWORD PTR [esp+0x18]
+ 8048ffe:	75 0f                	jne    804900f <cmd_view+0xe8>
+ 8049000:	83 fb 19             	cmp    ebx,0x19
+ 8049003:	75 0a                	jne    804900f <cmd_view+0xe8>
+ 8049005:	c6 44 1c 2a 54       	mov    BYTE PTR [esp+ebx*1+0x2a],0x54
+ 804900a:	e9 50 01 00 00       	jmp    804915f <cmd_view+0x238>
+ 804900f:	0f b6 ac 1c 9d 00 00 	movzx  ebp,BYTE PTR [esp+ebx*1+0x9d]
+ 8049016:	00 
+ 8049017:	89 ea                	mov    edx,ebp
+ 8049019:	0f be d2             	movsx  edx,dl
+ 804901c:	39 ca                	cmp    edx,ecx
+ 804901e:	0f 85 aa 00 00 00    	jne    80490ce <cmd_view+0x1a7>
+ 8049024:	89 f8                	mov    eax,edi
+ 8049026:	89 ea                	mov    edx,ebp
+ 8049028:	38 d0                	cmp    al,dl
+ 804902a:	0f 85 94 00 00 00    	jne    80490c4 <cmd_view+0x19d>
+ 8049030:	0f be 84 1c 9c 00 00 	movsx  eax,BYTE PTR [esp+ebx*1+0x9c]
+ 8049037:	00 
+ 8049038:	39 c8                	cmp    eax,ecx
+ 804903a:	7d 28                	jge    8049064 <cmd_view+0x13d>
+ 804903c:	0f be 84 1c 9e 00 00 	movsx  eax,BYTE PTR [esp+ebx*1+0x9e]
+ 8049043:	00 
+ 8049044:	39 c8                	cmp    eax,ecx
+ 8049046:	7d 0a                	jge    8049052 <cmd_view+0x12b>
+ 8049048:	c6 44 1c 2a 5e       	mov    BYTE PTR [esp+ebx*1+0x2a],0x5e
+ 804904d:	e9 0d 01 00 00       	jmp    804915f <cmd_view+0x238>
+ 8049052:	39 c1                	cmp    ecx,eax
+ 8049054:	0f 9c c0             	setl   al
+ 8049057:	8d 44 40 2c          	lea    eax,[eax+eax*2+0x2c]
+ 804905b:	88 44 1c 2a          	mov    BYTE PTR [esp+ebx*1+0x2a],al
+ 804905f:	e9 fb 00 00 00       	jmp    804915f <cmd_view+0x238>
+ 8049064:	39 c1                	cmp    ecx,eax
+ 8049066:	7d 2e                	jge    8049096 <cmd_view+0x16f>
+ 8049068:	0f be 84 1c 9e 00 00 	movsx  eax,BYTE PTR [esp+ebx*1+0x9e]
+ 804906f:	00 
+ 8049070:	39 c8                	cmp    eax,ecx
+ 8049072:	7d 0a                	jge    804907e <cmd_view+0x157>
+ 8049074:	c6 44 1c 2a 5c       	mov    BYTE PTR [esp+ebx*1+0x2a],0x5c
+ 8049079:	e9 e1 00 00 00       	jmp    804915f <cmd_view+0x238>
+ 804907e:	39 c1                	cmp    ecx,eax
+ 8049080:	b8 76 00 00 00       	mov    eax,0x76
+ 8049085:	ba 60 00 00 00       	mov    edx,0x60
+ 804908a:	0f 4d c2             	cmovge eax,edx
+ 804908d:	88 44 1c 2a          	mov    BYTE PTR [esp+ebx*1+0x2a],al
+ 8049091:	e9 c9 00 00 00       	jmp    804915f <cmd_view+0x238>
+ 8049096:	0f be 84 1c 9e 00 00 	movsx  eax,BYTE PTR [esp+ebx*1+0x9e]
+ 804909d:	00 
+ 804909e:	39 c8                	cmp    eax,ecx
+ 80490a0:	7d 0a                	jge    80490ac <cmd_view+0x185>
+ 80490a2:	c6 44 1c 2a 7e       	mov    BYTE PTR [esp+ebx*1+0x2a],0x7e
+ 80490a7:	e9 b3 00 00 00       	jmp    804915f <cmd_view+0x238>
+ 80490ac:	39 c1                	cmp    ecx,eax
+ 80490ae:	b8 2d 00 00 00       	mov    eax,0x2d
+ 80490b3:	ba 5f 00 00 00       	mov    edx,0x5f
+ 80490b8:	0f 4d c2             	cmovge eax,edx
+ 80490bb:	88 44 1c 2a          	mov    BYTE PTR [esp+ebx*1+0x2a],al
+ 80490bf:	e9 9b 00 00 00       	jmp    804915f <cmd_view+0x238>
+ 80490c4:	c6 44 1c 2a 77       	mov    BYTE PTR [esp+ebx*1+0x2a],0x77
+ 80490c9:	e9 91 00 00 00       	jmp    804915f <cmd_view+0x238>
+ 80490ce:	39 d1                	cmp    ecx,edx
+ 80490d0:	7e 30                	jle    8049102 <cmd_view+0x1db>
+ 80490d2:	83 f9 11             	cmp    ecx,0x11
+ 80490d5:	0f 84 84 00 00 00    	je     804915f <cmd_view+0x238>
+ 80490db:	39 c1                	cmp    ecx,eax
+ 80490dd:	8d 76 00             	lea    esi,[esi+0x0]
+ 80490e0:	7e 07                	jle    80490e9 <cmd_view+0x1c2>
+ 80490e2:	c6 44 1c 2a 20       	mov    BYTE PTR [esp+ebx*1+0x2a],0x20
+ 80490e7:	eb 76                	jmp    804915f <cmd_view+0x238>
+ 80490e9:	89 f8                	mov    eax,edi
+ 80490eb:	89 ea                	mov    edx,ebp
+ 80490ed:	38 d0                	cmp    al,dl
+ 80490ef:	b8 20 00 00 00       	mov    eax,0x20
+ 80490f4:	ba 4d 00 00 00       	mov    edx,0x4d
+ 80490f9:	0f 45 c2             	cmovne eax,edx
+ 80490fc:	88 44 1c 2a          	mov    BYTE PTR [esp+ebx*1+0x2a],al
+ 8049100:	eb 5d                	jmp    804915f <cmd_view+0x238>
+ 8049102:	8b 3d 80 7f 05 08    	mov    edi,DWORD PTR ds:0x8057f80
+ 8049108:	d3 ff                	sar    edi,cl
+ 804910a:	8b 44 24 1c          	mov    eax,DWORD PTR [esp+0x1c]
+ 804910e:	01 d8                	add    eax,ebx
+ 8049110:	31 c7                	xor    edi,eax
+ 8049112:	b8 67 66 66 66       	mov    eax,0x66666667
+ 8049117:	f7 ef                	imul   edi
+ 8049119:	c1 fa 03             	sar    edx,0x3
+ 804911c:	89 f8                	mov    eax,edi
+ 804911e:	c1 f8 1f             	sar    eax,0x1f
+ 8049121:	29 c2                	sub    edx,eax
+ 8049123:	8d 04 92             	lea    eax,[edx+edx*4]
+ 8049126:	c1 e0 02             	shl    eax,0x2
+ 8049129:	39 c7                	cmp    edi,eax
+ 804912b:	74 07                	je     8049134 <cmd_view+0x20d>
+ 804912d:	c6 44 1c 2a 2e       	mov    BYTE PTR [esp+ebx*1+0x2a],0x2e
+ 8049132:	eb 2b                	jmp    804915f <cmd_view+0x238>
+ 8049134:	8d 3c 19             	lea    edi,[ecx+ebx*1]
+ 8049137:	03 7c 24 1c          	add    edi,DWORD PTR [esp+0x1c]
+ 804913b:	b8 67 66 66 66       	mov    eax,0x66666667
+ 8049140:	f7 ef                	imul   edi
+ 8049142:	d1 fa                	sar    edx,1
+ 8049144:	89 f8                	mov    eax,edi
+ 8049146:	c1 f8 1f             	sar    eax,0x1f
+ 8049149:	29 c2                	sub    edx,eax
+ 804914b:	8d 04 92             	lea    eax,[edx+edx*4]
+ 804914e:	29 c7                	sub    edi,eax
+ 8049150:	83 ff 01             	cmp    edi,0x1
+ 8049153:	19 c0                	sbb    eax,eax
+ 8049155:	83 e0 1d             	and    eax,0x1d
+ 8049158:	83 c0 23             	add    eax,0x23
+ 804915b:	88 44 1c 2a          	mov    BYTE PTR [esp+ebx*1+0x2a],al
+ 804915f:	83 c3 01             	add    ebx,0x1
+ 8049162:	eb 11                	jmp    8049175 <cmd_view+0x24e>
+ 8049164:	bb 01 00 00 00       	mov    ebx,0x1
+ 8049169:	8d 77 fe             	lea    esi,[edi-0x2]
+ 804916c:	8d 47 ff             	lea    eax,[edi-0x1]
+ 804916f:	89 44 24 18          	mov    DWORD PTR [esp+0x18],eax
+ 8049173:	89 f9                	mov    ecx,edi
+ 8049175:	83 fb 31             	cmp    ebx,0x31
+ 8049178:	0f 8e 5f fe ff ff    	jle    8048fdd <cmd_view+0xb6>
+ 804917e:	89 cf                	mov    edi,ecx
+ 8049180:	83 f9 11             	cmp    ecx,0x11
+ 8049183:	74 0a                	je     804918f <cmd_view+0x268>
+ 8049185:	c6 44 24 2a 7c       	mov    BYTE PTR [esp+0x2a],0x7c
+ 804918a:	c6 44 24 5c 7c       	mov    BYTE PTR [esp+0x5c],0x7c
+ 804918f:	c6 44 24 5d 00       	mov    BYTE PTR [esp+0x5d],0x0
+ 8049194:	8d 44 24 2a          	lea    eax,[esp+0x2a]
+ 8049198:	89 04 24             	mov    DWORD PTR [esp],eax
+ 804919b:	e8 f0 f9 ff ff       	call   8048b90 <puts@plt>
+ 80491a0:	83 ef 01             	sub    edi,0x1
+ 80491a3:	85 ff                	test   edi,edi
+ 80491a5:	79 bd                	jns    8049164 <cmd_view+0x23d>
+ 80491a7:	c7 04 24 80 1e 05 08 	mov    DWORD PTR [esp],0x8051e80
+ 80491ae:	e8 dd f9 ff ff       	call   8048b90 <puts@plt>
+ 80491b3:	81 c4 dc 00 00 00    	add    esp,0xdc
+ 80491b9:	5b                   	pop    ebx
+ 80491ba:	5e                   	pop    esi
+ 80491bb:	5f                   	pop    edi
+ 80491bc:	5d                   	pop    ebp
+ 80491bd:	c3                   	ret
+
+080491be <show_move_menu>:
+ 80491be:	83 ec 1c             	sub    esp,0x1c
+ 80491c1:	83 3d cc 80 05 08 00 	cmp    DWORD PTR ds:0x80580cc,0x0
+ 80491c8:	74 05                	je     80491cf <show_move_menu+0x11>
+ 80491ca:	e8 58 fd ff ff       	call   8048f27 <cmd_view>
+ 80491cf:	c7 04 24 e1 a7 04 08 	mov    DWORD PTR [esp],0x804a7e1
+ 80491d6:	e8 b5 f9 ff ff       	call   8048b90 <puts@plt>
+ 80491db:	c7 04 24 36 a7 04 08 	mov    DWORD PTR [esp],0x804a736
+ 80491e2:	e8 a9 f9 ff ff       	call   8048b90 <puts@plt>
+ 80491e7:	c7 04 24 95 a7 04 08 	mov    DWORD PTR [esp],0x804a795
+ 80491ee:	e8 9d f9 ff ff       	call   8048b90 <puts@plt>
+ 80491f3:	c7 04 24 fb a7 04 08 	mov    DWORD PTR [esp],0x804a7fb
+ 80491fa:	e8 91 f9 ff ff       	call   8048b90 <puts@plt>
+ 80491ff:	c7 04 24 05 a8 04 08 	mov    DWORD PTR [esp],0x804a805
+ 8049206:	e8 85 f9 ff ff       	call   8048b90 <puts@plt>
+ 804920b:	c7 04 24 10 a8 04 08 	mov    DWORD PTR [esp],0x804a810
+ 8049212:	e8 79 f9 ff ff       	call   8048b90 <puts@plt>
+ 8049217:	c7 44 24 04 92 a7 04 	mov    DWORD PTR [esp+0x4],0x804a792
+ 804921e:	08 
+ 804921f:	c7 04 24 01 00 00 00 	mov    DWORD PTR [esp],0x1
+ 8049226:	e8 c5 f7 ff ff       	call   80489f0 <__printf_chk@plt>
+ 804922b:	b8 00 00 00 00       	mov    eax,0x0
+ 8049230:	eb 0e                	jmp    8049240 <show_move_menu+0x82>
+ 8049232:	c7 04 85 54 81 05 08 	mov    DWORD PTR [eax*4+0x8058154],0x8048f07
+ 8049239:	07 8f 04 08 
+ 804923d:	83 c0 01             	add    eax,0x1
+ 8049240:	83 f8 09             	cmp    eax,0x9
+ 8049243:	7e ed                	jle    8049232 <show_move_menu+0x74>
+ 8049245:	c7 05 58 81 05 08 f0 	mov    DWORD PTR ds:0x8058158,0x8048cf0
+ 804924c:	8c 04 08 
+ 804924f:	c7 05 5c 81 05 08 47 	mov    DWORD PTR ds:0x805815c,0x8049e47
+ 8049256:	9e 04 08 
+ 8049259:	c7 05 60 81 05 08 7b 	mov    DWORD PTR ds:0x8058160,0x8049e7b
+ 8049260:	9e 04 08 
+ 8049263:	c7 05 64 81 05 08 b1 	mov    DWORD PTR ds:0x8058164,0x8049eb1
+ 804926a:	9e 04 08 
+ 804926d:	83 c4 1c             	add    esp,0x1c
+ 8049270:	c3                   	ret
+
+08049271 <show_build_menu>:
+ 8049271:	83 ec 1c             	sub    esp,0x1c
+ 8049274:	83 3d cc 80 05 08 00 	cmp    DWORD PTR ds:0x80580cc,0x0
+ 804927b:	74 05                	je     8049282 <show_build_menu+0x11>
+ 804927d:	e8 a5 fc ff ff       	call   8048f27 <cmd_view>
+ 8049282:	c7 04 24 1a a8 04 08 	mov    DWORD PTR [esp],0x804a81a
+ 8049289:	e8 02 f9 ff ff       	call   8048b90 <puts@plt>

@@ -1,0 +1,30 @@
+bash_dbg: cannot set terminal process group (-1): Inappropriate ioctl for device
+bash_dbg: no job control in this shell
+bash_dbg-4.3$ ~/ctf/pwnable.tw/bash_revenge/work
+M1
+bash_dbg-4.3$ 
+Program received signal SIGSEGV, Segmentation fault.
+find_variable_internal (name=<optimized out>, force_tempenv=<optimized out>) at variables.c:1838
+warning: 1838	variables.c: No such file or directory
+#0  find_variable_internal (name=<optimized out>, force_tempenv=<optimized out>) at variables.c:1838
+#1  0x00000000004313af in find_variable (name=<optimized out>) at variables.c:2086
+#2  0x0000000000448738 in param_expand (string=string@entry=0x6baaa8 "$PIPESTATUS", sindex=sindex@entry=0x7fffffffd32c, quoted=quoted@entry=1, expanded_something=expanded_something@entry=0x0, contains_dollar_at=contains_dollar_at@entry=0x7fffffffd338, quoted_dollar_at_p=quoted_dollar_at_p@entry=0x7fffffffd330, had_quoted_null_p=0x7fffffffd334, pflags=0) at subst.c:8002
+#3  0x000000000044b384 in expand_word_internal (word=word@entry=0x6cf388, quoted=quoted@entry=1, isexp=isexp@entry=0, contains_dollar_at=contains_dollar_at@entry=0x7fffffffd448, expanded_something=expanded_something@entry=0x0) at subst.c:8373
+#4  0x000000000044b603 in expand_word_internal (word=<optimized out>, quoted=quoted@entry=0, isexp=isexp@entry=0, contains_dollar_at=contains_dollar_at@entry=0x7fffffffd50c, expanded_something=expanded_something@entry=0x7fffffffd508) at subst.c:8528
+#5  0x000000000044e6dc in shell_expand_word_list (eflags=31, tlist=0x6cf3c8) at subst.c:9535
+#6  expand_word_list_internal (list=<optimized out>, eflags=eflags@entry=31) at subst.c:9655
+#7  0x000000000044ef8a in expand_words (list=<optimized out>) at subst.c:9234
+#8  0x000000000042a1a1 in execute_simple_command (simple_command=<optimized out>, pipe_in=pipe_in@entry=-1, pipe_out=<optimized out>, pipe_out@entry=-1, async=async@entry=0, fds_to_close=fds_to_close@entry=0x6d2d88) at execute_cmd.c:3991
+#9  0x000000000042c208 in execute_command_internal (command=command@entry=0x6d2988, asynchronous=asynchronous@entry=0, pipe_in=pipe_in@entry=-1, pipe_out=pipe_out@entry=-1, fds_to_close=fds_to_close@entry=0x6d2d88) at execute_cmd.c:787
+#10 0x000000000042dd5e in execute_command (command=0x6d2988) at execute_cmd.c:390
+#11 0x00000000004171de in reader_loop () at eval.c:160
+#12 0x0000000000415c41 in main (argc=4, argv=0x7fffffffd978, env=0x7fffffffd9a0) at shell.c:755
+rdi            0x6b7c88            7044232
+rsi            0x6baac8            7056072
+rdx            0xa                 10
+rcx            0x0                 0
+rax            0x2020202020202020  2314885530818453536
+$1 = {name = 0x2020202020202020 <error: Cannot access memory at address 0x2020202020202020>, value = 0x4141414141414141 <error: Cannot access memory at address 0x4141414141414141>, exportstr = 0x2020202020202020 <error: Cannot access memory at address 0x2020202020202020>, dynamic_value = 0x2020202020202020, assign_func = 0x2020202020202020, attributes = 0, context = 538976288}
+$2 = (VAR_CONTEXT *) 0x6bfec8
+/mnt/c/Users/folly/AppData/Local/Temp/opencode/g2.gdb:11: Error in sourced command file:
+There is no member named bucket_array.
