@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+
+  stack_explorer:
+    build: .
+    hostname: stack_explorer
+    # readonly: true
+    cap_add:
+      - SYS_PTRACE
+    ports:
+      - "9999:9999"
+    environment:
+      - "LISTEN_PORT=9999"

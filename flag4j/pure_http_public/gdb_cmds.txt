@@ -1,0 +1,9 @@
+set follow-fork-mode child
+break *handle_contact_us+265
+commands
+silent
+printf "RDX=%p RCX=%p R8=%p R9=%p\n", $rdx, $rcx, $r8, $r9
+x/8gx $rsp
+continue
+end
+run 9005

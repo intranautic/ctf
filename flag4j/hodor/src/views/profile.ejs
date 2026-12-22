@@ -1,0 +1,51 @@
+<%- include("./partials/head.ejs") %>
+
+<body id="page-top">
+    <div id="wrapper">
+        <%- include("./partials/sidebar.ejs", { active: "Profile" }) %>
+
+        <div id="content-wrapper" class="d-flex flex-column">
+            <div id="content">
+                <!-- Begin Page Content -->
+                <div class="container-fluid">
+
+                    <div class="container mt-5">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Profile</h5>
+                                <form>
+                                    <div class="form-group">
+                                        <label for="usernameInput">Username</label>
+                                        <input type="text" class="form-control" id="usernameInput" placeholder="Enter username" value="">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="currentPasswordInput">Current Password</label>
+                                        <input type="text" class="form-control" id="currentPasswordInput" placeholder="Enter your current password" value="">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="newPasswordInput">New Password</label>
+                                        <input type="text" class="form-control" id="newPasswordInput" placeholder="Enter a new password" value="">
+                                    </div>
+                                    <div class="form-group text-muted">
+                                        <label>Register date:</label>
+                                        <br>
+                                        <label id="registerDateLabel" class="text-muted"></label>
+                                    </div>
+                                    <button id="updateProfileBtn" type="submit" class="btn btn-primary">Update Profile</button>
+                                    <p id="errorText" class="text-danger mt-1"></p>
+                                    <p id="successText" class="text-success mt-1"></p>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                
+                </div>
+
+            </div>
+            <%- include("./partials/bottombar.ejs") %>
+        </div>
+    </div>
+    <%- include("./partials/footer.ejs") %>
+    <script src="/js/profile.js"></script>
+</body>
+</html>

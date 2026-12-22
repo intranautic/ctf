@@ -1,0 +1,328 @@
+[x] Starting local process '/home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so'
+[+] Starting local process '/home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so': pid 151788
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 0, 'C': 345, 'Ruby': 0, 'Java': 0, 'Python': 0, 'Javascript': 0} minions=0
+[*] SD b'2' (fight)
+[*] SD b'0' ()
+[*] SD b'2' ()
+[*] SD b'0' ()
+[*] SD b'2' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 0, 'C': 421, 'Ruby': 0, 'Java': 0, 'Python': 0, 'Javascript': 0} minions=1
+[*] SD b'2' (fight)
+[*] SD b'3' ()
+[*] SD b'1' ()
+[*] SD b'3' ()
+[*] SD b'4' ()
+[*] SD b'0' ()
+[*] skills={'ASM': 0, 'C': 421, 'Ruby': 0, 'Java': 127, 'Python': 0, 'Javascript': 0} minions=2
+[*] SD b'2' (fight)
+[*] SD b'3' ()
+[*] SD b'3' ()
+[*] SD b'3' ()
+[*] SD b'2' ()
+[*] SD b'3' ()
+[*] skills={'ASM': 100, 'C': 421, 'Ruby': 0, 'Java': 127, 'Python': 0, 'Javascript': 0} minions=3
+[*] SD b'2' (fight)
+[*] SD b'0' ()
+[*] SD b'2' ()
+[*] SD b'3' ()
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] skills={'ASM': 100, 'C': 421, 'Ruby': 126, 'Java': 127, 'Python': 0, 'Javascript': 0} minions=4
+[*] SD b'2' (fight)
+[*] SD b'1' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'3' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 100, 'C': 421, 'Ruby': 218, 'Java': 127, 'Python': 0, 'Javascript': 0} minions=5
+[*] SD b'2' (fight)
+[*] SD b'2' ()
+[*] SD b'2' ()
+[*] SD b'0' ()
+[*] SD b'4' ()
+[*] SD b'0' ()
+[*] skills={'ASM': 100, 'C': 421, 'Ruby': 342, 'Java': 127, 'Python': 0, 'Javascript': 0} minions=6
+[*] SD b'2' (fight)
+[*] SD b'0' ()
+[*] SD b'2' ()
+[*] SD b'3' ()
+[*] SD b'1' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 100, 'C': 421, 'Ruby': 460, 'Java': 127, 'Python': 0, 'Javascript': 0} minions=7
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 100, 'C': 421, 'Ruby': 460, 'Java': 390, 'Python': 0, 'Javascript': 0} minions=7
+[*] SD b'2' (fight)
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'3' ()
+[*] SD b'2' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 197, 'C': 421, 'Ruby': 460, 'Java': 390, 'Python': 0, 'Javascript': 0} minions=8
+[*] SD b'2' (fight)
+[*] SD b'2' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] skills={'ASM': 197, 'C': 490, 'Ruby': 460, 'Java': 390, 'Python': 0, 'Javascript': 0} minions=9
+[*] SD b'2' (fight)
+[*] SD b'0' ()
+[*] SD b'3' ()
+[*] SD b'2' ()
+[*] SD b'1' ()
+[*] SD b'3' ()
+[*] skills={'ASM': 197, 'C': 609, 'Ruby': 460, 'Java': 390, 'Python': 0, 'Javascript': 0} minions=10
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'4' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 197, 'C': 609, 'Ruby': 460, 'Java': 494, 'Python': 0, 'Javascript': 0} minions=11
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 197, 'C': 609, 'Ruby': 460, 'Java': 745, 'Python': 0, 'Javascript': 0} minions=11
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'2' ()
+[*] SD b'4' ()
+[*] SD b'3' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 197, 'C': 684, 'Ruby': 460, 'Java': 745, 'Python': 0, 'Javascript': 0} minions=12
+[*] SD b'2' (fight)
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'0' ()
+[*] SD b'2' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 197, 'C': 768, 'Ruby': 460, 'Java': 745, 'Python': 0, 'Javascript': 0} minions=13
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] BOSS CREATION: web
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'2' ()
+[*] SD b'100' ()
+[*] SD b'2.0' ()
+[*] skills={'ASM': 197, 'C': 768, 'Ruby': 797, 'Java': 745, 'Python': 0, 'Javascript': 0} minions=13
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 197, 'C': 768, 'Ruby': 1072, 'Java': 745, 'Python': 0, 'Javascript': 0} minions=13
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'2' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 197, 'C': 768, 'Ruby': 1072, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=14
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'1' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 262, 'C': 768, 'Ruby': 1072, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=15
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'1' ()
+[*] SD b'3' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 322, 'C': 768, 'Ruby': 1072, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=16
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'0' ()
+[*] SD b'1' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 322, 'C': 768, 'Ruby': 1201, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=17
+[*] SD b'2' (fight)
+[*] SD b'0' ()
+[*] SD b'4' ()
+[*] SD b'3' ()
+[*] SD b'1' ()
+[*] SD b'2' ()
+[*] skills={'ASM': 322, 'C': 768, 'Ruby': 1265, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=18
+[*] SD b'2' (fight)
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] SD b'4' ()
+[*] skills={'ASM': 322, 'C': 768, 'Ruby': 1362, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=19
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'0' ()
+[*] SD b'0' ()
+[*] skills={'ASM': 322, 'C': 868, 'Ruby': 1362, 'Java': 881, 'Python': 0, 'Javascript': 0} minions=20
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'3' ()
+[*] SD b'0' ()
+[*] skills={'ASM': 322, 'C': 868, 'Ruby': 1362, 'Java': 1013, 'Python': 0, 'Javascript': 0} minions=21
+[*] SD b'2' (fight)
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] SD b'0' ()
+[*] SD b'3' ()
+[*] SD b'1' ()
+[*] skills={'ASM': 446, 'C': 868, 'Ruby': 1362, 'Java': 1013, 'Python': 0, 'Javascript': 0} minions=22
+[*] SD b'2' (fight)
+[*] SD b'4' ()
+[*] SD b'2' ()
+[*] SD b'0' ()
+[*] SD b'0' ()
+[*] SD b'0' ()
+[*] skills={'ASM': 446, 'C': 868, 'Ruby': 1444, 'Java': 1013, 'Python': 0, 'Javascript': 0} minions=23
+[*] SD b'2' (fight)
+[*] SD b'2' ()
+[*] SD b'0' ()
+[*] SD b'4' ()
+[*] SD b'3' ()
+[*] SD b'4' ()
+[*] BOSS CREATION: trojan
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] SD b'100' ()
+[*] SD b'x86' ()
+[*] skills={'ASM': 553, 'C': 868, 'Ruby': 1444, 'Java': 1013, 'Python': 0, 'Javascript': 0} minions=24
+[*] BOTH CREATED
+MAPS-AT-START:
+    55557dc05000-55557dc37000 rw-p 00000000 00:00 0                          [heap]
+    755e33e00000-755e33f08000 r-xp 00000000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    755e33f08000-755e34107000 ---p 00108000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    755e34107000-755e34108000 r--p 00107000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    755e34108000-755e34109000 rw-p 00108000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    755e34200000-755e343bf000 r-xp 00000000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    755e343bf000-755e345bf000 ---p 001bf000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    755e345bf000-755e345c3000 r--p 001bf000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    755e345c3000-755e345c5000 rw-p 001c3000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    755e34600000-755e34616000 r-xp 00000000 08:30 155716                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libgcc_s.so.1
+    755e34616000-755e34815000 ---p 00016000 08:30 155716                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libgcc_s.so.1
+    755e34815000-755e34816000 rw-p 00015000 08:30 155716                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libgcc_s.so.1
+    755e34a00000-755e34b72000 r-xp 00000000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    755e34b72000-755e34d72000 ---p 00172000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    755e34d72000-755e34d7c000 r--p 00172000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    755e34d7c000-755e34d7e000 rw-p 0017c000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    755e34e00000-755e34e0d000 r-xp 00000000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    755e34e0d000-755e3500c000 ---p 0000d000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    755e3500c000-755e3500d000 r--p 0000c000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    755e3500d000-755e3500e000 rw-p 0000d000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    755e35200000-755e35226000 r-xp 00000000 08:30 149739                     /home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so
+    755e35425000-755e35426000 r--p 00025000 08:30 149739                     /home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so
+    755e35426000-755e35427000 rw-p 00026000 08:30 149739                     /home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so
+    7ffddbd7f000-7ffddbda1000 rw-p 00000000 00:00 0                          [stack]
+[*] SD b'3' (manage)
+[*] SD b't' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+AFTER-CREATE trojan ratios: ['0x7ffddbd9eef0', '0x64']
+[*] SD b'3' (manage)
+[*] SD b'w' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+AFTER-CREATE web ratios: ['0x7ffddbd9eef0', '0x64']
+[*] SD b'3' (manage)
+[*] SD b't' ()
+[*] SD b'2' (change)
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'x86' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+TRIAL0 trojan change ratios: ['0x1000000', '0x1000000']
+[*] SD b'3' (manage)
+[*] SD b't' ()
+[*] SD b'2' (change)
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'x86' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+TRIAL1 trojan change ratios: ['0x1000000', '0x1000000']
+[*] SD b'3' (manage)
+[*] SD b't' ()
+[*] SD b'2' (change)
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'1' ()
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'x86' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+TRIAL2 trojan change ratios: ['0x1000000', '0x1000000']
+[*] SD b'3' (manage)
+[*] SD b'w' ()
+[*] SD b'2' (change)
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+TRIAL0 web change ratios: ['0x1000000', '0x1000000']
+[*] SD b'3' (manage)
+[*] SD b'w' ()
+[*] SD b'2' (change)
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+TRIAL1 web change ratios: ['0x1000000', '0x1000000']
+[*] SD b'3' (manage)
+[*] SD b'w' ()
+[*] SD b'2' (change)
+[*] SD b'1' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'2' ()
+[*] SD b'+' ()
+[*] SD b'2.0' ()
+[*] SD b'1' (show info)
+[*] SD b'3' (back)
+TRIAL2 web change ratios: ['0x1000000', '0x1000000']
+[*] Stopped process '/home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so' (pid 151788)

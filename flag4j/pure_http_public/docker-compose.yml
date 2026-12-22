@@ -1,0 +1,11 @@
+version: '3'
+
+services:
+
+  pure_http:
+    container_name: pure_http
+    build: .
+    ports:
+      - "9000:9000"
+    environment:
+      - PORT=9000

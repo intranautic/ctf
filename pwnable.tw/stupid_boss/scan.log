@@ -1,0 +1,156 @@
+[!] BOTH CREATED skills={'ASM': 629, 'C': 1188, 'Ruby': 928, 'Java': 591, 'Python': 0, 'Javascript': 0}
+CREATE-TIME STACK LEAK: 0x7ffefe80a550
+SCAN:
+  -0x200 [0x7ffefe80a350]: b'\xb0\xa3\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a3b0
+  -0x1f8 [0x7ffefe80a358]: b'\xa01\x1btUU\n' -> 0xa5555741b31a0
+  -0x1f0 [0x7ffefe80a360]: b'\x80\xa3\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a380
+  -0x1e8 [0x7ffefe80a368]: b'\xec\x8b\n' -> 0xa8bec
+  -0x1e0 [0x7ffefe80a370]: b'H\xd0 \x16\xfaw\n' -> 0xa77fa1620d048
+  -0x1d8 [0x7ffefe80a378]: b'\xa01\x1btUU\n' -> 0xa5555741b31a0
+  -0x1d0 [0x7ffefe80a380]: b'\xa0\xa3\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a3a0
+  -0x1c8 [0x7ffefe80a388]: b'h\x12\xd2\x15\xfaw\n' -> 0xa77fa15d21268
+  -0x1c0 [0x7ffefe80a390]: b'!\n' -> 0xa21
+  -0x1b8 [0x7ffefe80a398]: b'\xa0\xd2 \x16\xfaw\n' -> 0xa77fa1620d2a0
+  -0x1b0 [0x7ffefe80a3a0]: b'\xc0\xa3\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a3c0
+  -0x1a8 [0x7ffefe80a3a8]: b'\x7f{\n' -> 0xa7b7f
+  -0x1a0 [0x7ffefe80a3b0]: b'\x10\xa5\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a510
+  -0x198 [0x7ffefe80a3b8]: b'\xa01\x1btUU\n' -> 0xa5555741b31a0
+  -0x190 [0x7ffefe80a3c0]: b'\xf0\xa3\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a3f0
+  -0x188 [0x7ffefe80a3c8]: b'3\xf0\xc8\x15\xfaw\n' -> 0xa77fa15c8f033
+  -0x180 [0x7ffefe80a3d0]: b'\x01\n' -> 0xa01
+  -0x178 [0x7ffefe80a3d8]: b'\n' -> 0xa
+  -0x170 [0x7ffefe80a3e0]: b'\x801\x1btUU\n' -> 0xa5555741b3180
+  -0x168 [0x7ffefe80a3e8]: b' \xa4\x80\xfe\x06\n' -> 0xa06fe80a420
+  -0x160 [0x7ffefe80a3f0]: b'\xc0\x01\xf8\x15\xfaw\n' -> 0xa77fa15f801c0
+  -0x158 [0x7ffefe80a3f8]: b'\xa01\x1btUU\n' -> 0xa5555741b31a0
+  -0x150 [0x7ffefe80a400]: b'XX\xf7\x15\xfaw\n' -> 0xa77fa15f75858
+  -0x148 [0x7ffefe80a408]: b'\x80G\xf7\x15\xfaw\n' -> 0xa77fa15f74780
+  -0x140 [0x7ffefe80a410]: b'\xe08|\x15\xfaw\n' -> 0xa77fa157c38e0
+  -0x138 [0x7ffefe80a418]: b'\xff\x8bG\x15\xfaw\n' -> 0xa77fa15478bff
+  -0x130 [0x7ffefe80a420]: b' F|\x15\xfaw\n' -> 0xa77fa157c4620
+  -0x128 [0x7ffefe80a428]: b'\x03\n' -> 0xa03
+  -0x120 [0x7ffefe80a430]: b'\x03\n' -> 0xa03
+  -0x118 [0x7ffefe80a438]: b'\xe5\xa4\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a4e5
+  -0x110 [0x7ffefe80a440]: b'\x03\n' -> 0xa03
+  -0x108 [0x7ffefe80a448]: b'\x8a\x93G\x15\xfaw\n' -> 0xa77fa1547938a
+  -0x100 [0x7ffefe80a450]: b'*\n' -> 0xa2a
+  -0x0f8 [0x7ffefe80a458]: b'\x03\n' -> 0xa03
+  -0x0f0 [0x7ffefe80a460]: b' F|\x15\xfaw\n' -> 0xa77fa157c4620
+  -0x0e8 [0x7ffefe80a468]: b'\xe5\xa4\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a4e5
+  -0x0e0 [0x7ffefe80a470]: b'\x03\n' -> 0xa03
+  -0x0d8 [0x7ffefe80a478]: b'\x01\n' -> 0xa01
+  -0x0d0 [0x7ffefe80a480]: b'\n' -> 0xa
+  -0x0c8 [0x7ffefe80a488]: b'\xbb\xe7F\x15\xfaw\n' -> 0xa77fa1546e7bb
+  -0x0c0 [0x7ffefe80a490]: b'\n' -> 0xa
+  -0x0b8 [0x7ffefe80a498]: b'p\xa5\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a570
+  -0x0b0 [0x7ffefe80a4a0]: b'\x03\n' -> 0xa03
+  -0x0a8 [0x7ffefe80a4a8]: b'\xff\x8bG\x15\xfaw\n' -> 0xa77fa15478bff
+  -0x0a0 [0x7ffefe80a4b0]: b' F|\x15\xfaw\n' -> 0xa77fa157c4620
+  -0x098 [0x7ffefe80a4b8]: b'\x02\n' -> 0xa02
+  -0x090 [0x7ffefe80a4c0]: b'\x02\n' -> 0xa02
+  -0x088 [0x7ffefe80a4c8]: b'\xff\x8bG\x15\xfaw\n' -> 0xa77fa15478bff
+  -0x080 [0x7ffefe80a4d0]: b' F|\x15\xfaw\n' -> 0xa77fa157c4620
+  -0x078 [0x7ffefe80a4d8]: b'\x01\n' -> 0xa01
+  -0x070 [0x7ffefe80a4e0]: b'\x01\n' -> 0xa01
+  -0x068 [0x7ffefe80a4e8]: b'\xe8\xa4\n' -> 0xaa4e8
+  -0x060 [0x7ffefe80a4f0]: b'\x01\n' -> 0xa01
+  -0x058 [0x7ffefe80a4f8]: b'\x8a\x93G\x15\xfaw\n' -> 0xa77fa1547938a
+  -0x050 [0x7ffefe80a500]: b' F|\x15\xfaw\n' -> 0xa77fa157c4620
+  -0x048 [0x7ffefe80a508]: b'\x01\n' -> 0xa01
+  -0x040 [0x7ffefe80a510]: b' F|\x15\xfaw\n' -> 0xa77fa157c4620
+  -0x038 [0x7ffefe80a518]: b'\x18\xa5\n' -> 0xaa518
+  -0x030 [0x7ffefe80a520]: b'\x01\n' -> 0xa01
+  -0x028 [0x7ffefe80a528]: b'\x01\n' -> 0xa01
+  -0x020 [0x7ffefe80a530]: b'\x90\xa5\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a590
+  -0x018 [0x7ffefe80a538]: b'\xbb\xe7F\x15\xfaw\n' -> 0xa77fa1546e7bb
+  -0x010 [0x7ffefe80a540]: b'@\xd0 \x16\xfaw\n' -> 0xa77fa1620d040
+  -0x008 [0x7ffefe80a548]: b'@\xd0 \x16\xfaw\n' -> 0xa77fa1620d040
+  +0x000 [0x7ffefe80a550]: b'H\xd0 \x16\xfaw\n' -> 0xa77fa1620d048
+  +0x008 [0x7ffefe80a558]: b'\xa8\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a7a8
+  +0x010 [0x7ffefe80a560]: b'\x01\n' -> 0xa01
+  +0x018 [0x7ffefe80a568]: b'\xb6\xee\xd0\x15\xfaw\n' -> 0xa77fa15d0eeb6
+  +0x020 [0x7ffefe80a570]: b'\n\n' -> 0xa0a
+  +0x028 [0x7ffefe80a578]: b'x\xa5\n' -> 0xaa578
+  +0x030 [0x7ffefe80a580]: b'\n' -> 0xa
+  +0x038 [0x7ffefe80a588]: b'\xed\xe8\xd0\x15\xfaw\n' -> 0xa77fa15d0e8ed
+  +0x040 [0x7ffefe80a590]: b'\x01\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a701
+  +0x048 [0x7ffefe80a598]: b'@\xd0 \x16\xfaw\n' -> 0xa77fa1620d040
+  +0x050 [0x7ffefe80a5a0]: b'@\xd0 \x16\xfaw\n' -> 0xa77fa1620d040
+  +0x058 [0x7ffefe80a5a8]: b'\n' -> 0xa
+  +0x060 [0x7ffefe80a5b0]: b'\xc0\x01\xf8\x15\xfaw\n' -> 0xa77fa15f801c0
+  +0x068 [0x7ffefe80a5b8]: b'\xb8\xa5\n' -> 0xaa5b8
+  +0x070 [0x7ffefe80a5c0]: b'@\xd0 \x16\xfaw\n' -> 0xa77fa1620d040
+  +0x078 [0x7ffefe80a5c8]: b'`)\n' -> 0xa2960
+  +0x080 [0x7ffefe80a5d0]: b'\xa8\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a7a8
+  +0x088 [0x7ffefe80a5d8]: b'\n' -> 0xa
+  +0x090 [0x7ffefe80a5e0]: b'\n' -> 0xa
+  +0x098 [0x7ffefe80a5e8]: b"'\xf2\xd0\x15\xfaw\n" -> 0xa77fa15d0f227
+  +0x0a0 [0x7ffefe80a5f0]: b'\xc0\x01\xf8\x15\xfaw\n' -> 0xa77fa15f801c0
+  +0x0a8 [0x7ffefe80a5f8]: b'\n' -> 0xa
+  +0x0b0 [0x7ffefe80a600]: b' \xa6\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a620
+  +0x0b8 [0x7ffefe80a608]: b'\xa1\\\n' -> 0xa5ca1
+  +0x0c0 [0x7ffefe80a610]: b'@\xd0 \x16\xfaw\n' -> 0xa77fa1620d040
+  +0x0c8 [0x7ffefe80a618]: b'\xc02\x1btUU\n' -> 0xa5555741b32c0
+  +0x0d0 [0x7ffefe80a620]: b'P\xa6\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a650
+  +0x0d8 [0x7ffefe80a628]: b'vb\n' -> 0xa6276
+  +0x0e0 [0x7ffefe80a630]: b'\n' -> 0xa
+  +0x0e8 [0x7ffefe80a638]: b'\xa02\x1btUU\n' -> 0xa5555741b32a0
+  +0x0f0 [0x7ffefe80a640]: b'\n' -> 0xa
+  +0x0f8 [0x7ffefe80a648]: b'\n' -> 0xa
+  +0x100 [0x7ffefe80a650]: b'\x80\xa6\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a680
+  +0x108 [0x7ffefe80a658]: b'hf\n' -> 0xa6668
+  +0x110 [0x7ffefe80a660]: b'\n' -> 0xa
+  +0x118 [0x7ffefe80a668]: b'\xa02\x1btUU\n' -> 0xa5555741b32a0
+  +0x120 [0x7ffefe80a670]: b'@\xd0 \x16\x01\n' -> 0xa011620d040
+  +0x128 [0x7ffefe80a678]: b'\n' -> 0xa
+  +0x130 [0x7ffefe80a680]: b'\xa0\xa6\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a6a0
+  +0x138 [0x7ffefe80a688]: b'\xed8\n' -> 0xa38ed
+  +0x140 [0x7ffefe80a690]: b'@\xd0 \x16\xfat\x01\x01\n' -> 0x10174fa1620d040
+  +0x148 [0x7ffefe80a698]: b'\n' -> 0xa
+  +0x150 [0x7ffefe80a6a0]: b'\xd0\xa6\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a6d0
+  +0x158 [0x7ffefe80a6a8]: b'\xe1@\n' -> 0xa40e1
+  +0x160 [0x7ffefe80a6b0]: b'\xb0\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a7b0
+  +0x168 [0x7ffefe80a6b8]: b'`)\n' -> 0xa2960
+  +0x170 [0x7ffefe80a6c0]: b'\xa8\xa7\x80\xfe\x03\n' -> 0xa03fe80a7a8
+  +0x178 [0x7ffefe80a6c8]: b'\n' -> 0xa
+  +0x180 [0x7ffefe80a6d0]: b'0\x8f\n' -> 0xa8f30
+  +0x188 [0x7ffefe80a6d8]: b'0\x08B\x15\xfaw\n' -> 0xa77fa15420830
+  +0x190 [0x7ffefe80a6e0]: b'\xc0\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a7c0
+  +0x198 [0x7ffefe80a6e8]: b'\xb0\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a7b0
+  +0x1a0 [0x7ffefe80a6f0]: b'@\xd9\xf7\x15\x01\n' -> 0xa0115f7d940
+  +0x1a8 [0x7ffefe80a6f8]: b'C@\n' -> 0xa4043
+  +0x1b0 [0x7ffefe80a700]: b'\n' -> 0xa
+  +0x1b8 [0x7ffefe80a708]: b'I\xb2U\xdd\xfa2\n\x02`)\n' -> 0x20a32fadd55b249
+  +0x1c0 [0x7ffefe80a710]: b'`)\n' -> 0xa2960
+  +0x1c8 [0x7ffefe80a718]: b'\xa8\xa7\x80\xfe\xfe\x7f\n' -> 0xa7ffefe80a7a8
+  +0x1d0 [0x7ffefe80a720]: b'\n' -> 0xa
+  +0x1d8 [0x7ffefe80a728]: b'\n' -> 0xa
+  +0x1e0 [0x7ffefe80a730]: b'I\xb2\xf5\x8e\xfa\xe3\x03\x12I\xb2\xe5\xcc\x7f4\n\x02\n' -> 0x1203e3fa8ef5b249
+  +0x1e8 [0x7ffefe80a738]: b'I\xb2\xe5\xcc\x7f4\n\x02\n' -> 0x20a347fcce5b249
+  +0x1f0 [0x7ffefe80a740]: b'\n' -> 0xa
+  +0x1f8 [0x7ffefe80a748]: b'\n' -> 0xa
+MAPS:
+    5555741a1000-5555741d3000 rw-p 00000000 00:00 0                          [heap]
+    77fa15000000-77fa15108000 r-xp 00000000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    77fa15108000-77fa15307000 ---p 00108000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    77fa15307000-77fa15308000 r--p 00107000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    77fa15308000-77fa15309000 rw-p 00108000 08:30 149767                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libm-2.23.so
+    77fa15400000-77fa155bf000 r-xp 00000000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    77fa155bf000-77fa157bf000 ---p 001bf000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    77fa157bf000-77fa157c3000 r--p 001bf000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    77fa157c3000-77fa157c5000 rw-p 001c3000 08:30 149738                     /home/folly/ctf/pwnable.tw/stupid_boss/run/libc.so.6
+    77fa15800000-77fa15816000 r-xp 00000000 08:30 155716                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libgcc_s.so.1
+    77fa15816000-77fa15a15000 ---p 00016000 08:30 155716                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libgcc_s.so.1
+    77fa15a15000-77fa15a16000 rw-p 00015000 08:30 155716                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/lib/x86_64-linux-gnu/libgcc_s.so.1
+    77fa15c00000-77fa15d72000 r-xp 00000000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    77fa15d72000-77fa15f72000 ---p 00172000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    77fa15f72000-77fa15f7c000 r--p 00172000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    77fa15f7c000-77fa15f7e000 rw-p 0017c000 08:30 155719                     /home/folly/ctf/pwnable.tw/stupid_boss/run/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.21
+    77fa16000000-77fa1600d000 r-xp 00000000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    77fa1600d000-77fa1620c000 ---p 0000d000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    77fa1620c000-77fa1620d000 r--p 0000c000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    77fa1620d000-77fa1620e000 rw-p 0000d000 08:30 149740                     /home/folly/ctf/pwnable.tw/stupid_boss/run/stupid
+    77fa16400000-77fa16426000 r-xp 00000000 08:30 149739                     /home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so
+    77fa16625000-77fa16626000 r--p 00025000 08:30 149739                     /home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so
+    77fa16626000-77fa16627000 rw-p 00026000 08:30 149739                     /home/folly/ctf/pwnable.tw/stupid_boss/run/ld-2.23.so
+    7ffefe7eb000-7ffefe80d000 rw-p 00000000 00:00 0                          [stack]

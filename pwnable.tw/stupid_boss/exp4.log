@@ -1,0 +1,8 @@
+[!] BOSS CREATION: trojan
+[!] BOSS CREATION: web
+[!] BOTH CREATED skills={'ASM': 1358, 'C': 1236, 'Ruby': 1020, 'Java': 727, 'Python': 0, 'Javascript': 0} minions=17
+[!] STACK LEAK 0x7ffe5c8e0800
+[!] libc candidate: leak+0x188 q=0x781aaea20830 base=0x781aaea00000
+[!] LIBC 0x781aaea00000
+[!] WROTE __free_hook=0x781aaea45390
+[!] TRIGGERED

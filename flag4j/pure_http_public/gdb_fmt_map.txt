@@ -1,0 +1,21 @@
+set pagination off
+set confirm off
+set follow-fork-mode child
+break fprintf
+commands
+silent
+printf "=== fprintf hit ===\n"
+bt 6
+info registers rdi rsi rdx rcx r8 r9 rsp rbp
+printf "\n--- raw stack at rsp (args 5+) ---\n"
+x/40gx $rsp
+printf "\n--- arg1..4 holders ---\n"
+printf "arg1(rdx)=%p arg2(rcx)=%p arg3(r8)=%p arg4(r9)=%p\n", $rdx, $rcx, $r8, $r9
+printf "\n--- fmt buffer (rsi) ---\n"
+x/8gx $rsi
+printf "\n--- what do stack-pointer-like args point at? ---\n"
+x/8gx $rdx
+kill
+quit
+end
+run 9007
